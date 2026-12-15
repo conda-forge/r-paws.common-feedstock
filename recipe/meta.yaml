@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.common
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d5161c4f82b4b046fd26baf17612ef8ad6df5a8a9653dcecad27d4b3672b9370
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
